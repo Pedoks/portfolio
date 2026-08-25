@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { Github, Linkedin } from "lucide-react";
+import { FaGithub, FaLinkedin } from "react-icons/fa6";
 import heroImage from "../assets/portfolio.jpg";
 
 // Roles the typewriter cycles through under the name
@@ -110,7 +110,7 @@ export default function Hero() {
               aria-label="GitHub"
               className="text-slate-500 dark:text-slate-400 hover:text-[#3B5BFD] dark:hover:text-blue-400 transition-colors duration-300 ease-in-out"
             >
-              <Github className="w-5 h-5" />
+              <FaGithub className="w-5 h-5" />
             </a>
             <a
               href="https://www.linkedin.com/in/alfred-belles-90642a409/"
@@ -119,7 +119,7 @@ export default function Hero() {
               aria-label="LinkedIn"
               className="text-slate-500 dark:text-slate-400 hover:text-[#3B5BFD] dark:hover:text-blue-400 transition-colors duration-300 ease-in-out"
             >
-              <Linkedin className="w-5 h-5" />
+              <FaLinkedin className="w-5 h-5" />
             </a>
           </div>
         </div>
