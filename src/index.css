@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Dark mode variant for Tailwind v4 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Your CSS variables */
+:root {
+  --accent: #3B5BFD;
+  --accent-bg: #e8edff;
+  --accent-border: #3B5BFD;
+  --border: #e5e7eb;
+  --text-h: #1a1a2e;
+  --social-bg: #f3f4f6;
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.dark {
+  --accent: #60a5fa;
+  --accent-bg: #1e293b;
+  --accent-border: #60a5fa;
+  --border: #334155;
+  --text-h: #f1f5f9;
+  --social-bg: #1e293b;
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+}
